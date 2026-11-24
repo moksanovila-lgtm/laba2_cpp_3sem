@@ -1,0 +1,134 @@
+{
+  "tests": 22,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "CsvLoaderTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "LoadNonExistentFileThrows",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_csv_loader.cpp",
+          "line": 5
+        },
+        {
+          "name": "LoadOnePerson",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_csv_loader.cpp",
+          "line": 9
+        },
+        {
+          "name": "LoadEmptyFile",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_csv_loader.cpp",
+          "line": 18
+        },
+        {
+          "name": "LoadThreePersons",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_csv_loader.cpp",
+          "line": 23
+        },
+        {
+          "name": "SaveAndReload",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_csv_loader.cpp",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "name": "PersonIndexerTest",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "BuildAndGet",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 16
+        },
+        {
+          "name": "DuplicateKeyReturnsAll",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 34
+        },
+        {
+          "name": "CompositeAttribute",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 51
+        },
+        {
+          "name": "UnknownAttributeThrows",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 64
+        },
+        {
+          "name": "GetIndexForUnknownAttributeReturnsNull",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 72
+        },
+        {
+          "name": "GetAttributes",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 81
+        },
+        {
+          "name": "EmptyData",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_person_indexer.cpp",
+          "line": 94
+        }
+      ]
+    },
+    {
+      "name": "TreeIndexTest",
+      "tests": 10,
+      "testsuite": [
+        {
+          "name": "Empty",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 7
+        },
+        {
+          "name": "InsertAndGet",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 14
+        },
+        {
+          "name": "MultipleInserts",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 26
+        },
+        {
+          "name": "Remove",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 40
+        },
+        {
+          "name": "RemoveNonExistent",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 50
+        },
+        {
+          "name": "DuplicateKeyAppends",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 55
+        },
+        {
+          "name": "GetRangeSimple",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 70
+        },
+        {
+          "name": "GetRangeSingleElement",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 89
+        },
+        {
+          "name": "GetRangeMirror",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 104
+        },
+        {
+          "name": "GetRangeEmpty",
+          "file": "D:\\lab2_cpp_3sem\\tests\\test_tree_index.cpp",
+          "line": 119
+        }
+      ]
+    }
+  ]
+}
