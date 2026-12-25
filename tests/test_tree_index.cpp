@@ -105,12 +105,12 @@ TEST(TreeIndexTest, GetRangeMirror) {
     TreeIndex<std::string, ArraySequence<int>> idx;
     ArraySequence<int> v;
     v.PushBack(42);
-    idx.Add("a", v);
-    idx.Add("b", v);
-    idx.Add("c", v);
     idx.Add("d", v);
+    idx.Add("c", v);
+    idx.Add("b", v);
+    idx.Add("a", v);  
     int count = 0;
-    idx.GetRange("d", "a", [&](const std::string&, const ArraySequence<int>&) {
+    idx.GetRange("a", "d", [&](const std::string&, const ArraySequence<int>&) {
         count++;
     });
     EXPECT_EQ(count, 4);   
